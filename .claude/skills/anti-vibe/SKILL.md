@@ -6,7 +6,7 @@ argument-hint: "build <brief> | fix <path> | redesign <path> | audit <path> | fi
 
 # Anti-vibe
 
-One entry point over five third-party design tools, each kept unmodified under `engines/`. Your job is to pick **one lead engine**, read its file, and follow it. Do not load them all, and do not blend their styles.
+One entry point over six third-party design tools, each kept unmodified under `engines/`. Your job is to pick **one lead engine**, read its file, and follow it. Do not load them all, and do not blend their styles.
 
 Paths inside an engine file are relative to that engine's own folder: where it says `<skill-dir>` or "this skill's folder", use that folder.
 
@@ -19,7 +19,8 @@ First match wins.
 | The project depends on `@astryxdesign/*`, or the user asks for Astryx | `engines/astryx/SKILL.md` |
 | `figure`: an interactive line figure from an idea | `engines/hairline/hairline-create/SKILL.md` |
 | `figure`: the same, from an `.svg` file | `engines/hairline/hairline-adopt/SKILL.md` |
-| `fix`: an existing screen looks AI-made; keep its content and section order | `engines/unslop/SKILL.md` |
+| `fix`, and the screen is in Korean, Japanese or Chinese, or the user wants the story video | `engines/unslop/SKILL.md` |
+| `fix`: an existing screen looks AI-made; keep its content and section order | `engines/charles-unslop/SKILL.md` |
 | `redesign`: new layout and visual system, same content and wiring | `engines/hallmark/SKILL.md` (its `redesign` verb) |
 | `audit`: report only, change nothing | `engines/hallmark/SKILL.md` (its `audit` verb) |
 | `build`: a new page or component | `engines/hallmark/SKILL.md` |
@@ -34,7 +35,8 @@ Use these to support the lead engine, never to overrule it.
 
 - **References and existing components** (React, Tailwind, shadcn projects): `engines/21st/ui-reference/SKILL.md`, `ui-explore`, `ui-build`, `cli-use` and `ui-review` beside it.
 - **A line figure inside a page**: Hairline, only if the page's direction calls for that drawing style.
-- **A second check on a finished screen**: the list in `engines/unslop/references/signs.md`.
+- **A second check on a finished screen**: the list in `engines/charles-unslop/references/signs.md`.
+- `charles-unslop` mentions other skills (`charles-polish`, `charles-ux-animation`) that are not included. Skip those hand-offs.
 
 ## Precedence
 
@@ -65,4 +67,4 @@ If an outside service is unavailable or declined, carry on with the lead engine 
 
 ## Credits
 
-Keep them. Sources, versions and licenses are in `THIRD_PARTY.md`. Unslop is by Damir Sokolovsky (CC BY 4.0).
+Keep them. Sources, versions and licenses are in `THIRD_PARTY.md`. Unslop is by Damir Sokolovsky, and charles-unslop is Charles Liu's adaptation of it (both CC BY 4.0).
