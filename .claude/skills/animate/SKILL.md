@@ -1,9 +1,9 @@
 ---
-name: animated
-description: Adds purposeful, accessible animation to web interfaces. Use when the user asks to animate, add motion, transitions, micro-interactions, scroll effects, a loading or success animation, to play a Lottie file, to use Anime.js, Motion (Framer Motion) or affectUI, to review existing animation, or runs /animated.
+name: animate
+description: Adds purposeful, accessible animation to web interfaces. Use when the user asks to animate, add motion, transitions, micro-interactions, scroll effects, a loading or success animation, to play a Lottie file, to use Anime.js, Motion (Framer Motion) or affectUI, to review existing animation, or runs /animate.
 ---
 
-# Animated
+# Animate
 
 Choose **one** tool for the job, read its file, then follow `references/rules.md`.
 
