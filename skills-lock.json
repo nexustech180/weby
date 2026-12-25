@@ -1,0 +1,13 @@
+{
+  "skills": {
+    "agentmail": {
+      "commit": "b60034a45bcd01953c83321204610341eeb34769",
+      "computedHash": "90a8984d6c73f2de3c37452e5a3fa9952c1582713dca8c773837b8184774a410",
+      "installMode": "copy",
+      "skillPath": "agentmail/SKILL.md",
+      "source": "agentmail-to/agentmail-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
